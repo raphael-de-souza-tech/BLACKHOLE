@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: url(./bg.gif);
+  overflow: hidden;
+}
+
+span {
+  background: url(./bh.png);
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  pointer-events: none;
+  background-size: cover;
+  animation: animate 3s linear forwards;
+}
+
+@keyframes animate {
+  0% {
+    opacity: 1;
+    filter: hue-rotate(0);
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    filter: hue-rotate(720deg);
+    transform: translateY(-200px);
+  }
+}
